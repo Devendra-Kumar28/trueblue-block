@@ -1,0 +1,27 @@
+{
+  "apiVersion": 2,
+  "name": "my-plugin/trueblue-block",
+  "title": "TrueBlue Block",
+  "category": "widgets",
+  "icon": "portfolio",
+  "description": "A custom block with title, description, image and animation.",
+  "editorScript": "trueblue_block_editor",
+  "style": "trueblue_block_style",
+  "script": "trueblue_frontend",
+  "attributes": {
+    "title": {
+      "type": "string",
+      "source": "html",
+      "selector": "h2"
+    },
+    "description": {
+      "type": "string",
+      "source": "html",
+      "selector": "p"
+    },
+    "imageURL": {
+      "type": "string",
+      "default": ""
+    }
+  }
+}
